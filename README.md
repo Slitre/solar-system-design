@@ -169,12 +169,15 @@ My primary responsibility was the design, implementation and verification of the
 
 The report contains detailed design calculations, component selection justifications, controller implementations, experimental waveforms and requirements verification.
 
-## Project Team
+## Contributors
 
-Developed as part of UNSW ELEC4123 — Design Proficiency, 2026.
+Developed as part of UNSW ELEC4123 — Design Proficiency (2026).
 
-- **Leo Ng** — Load 1 power converter, PI control and MPPT.
-- **Kevin Nguyen** — Load 2 power converter and voltage regulation.
-- **Haowen Li** — Power protection circuitry.
+| Contributor | Responsibilities | Contact |
+|---|---|---|
+| Hei Leong Leo Ng | Load 1 converter, PI control and MPPT | [Email](mailto:z5483691@ad.unsw.edu.au) |
+| Vu Hung (Kevin) Nguyen | Load 2 converter and voltage regulation | [Email](mailto:z5477506@ad.unsw.edu.au) |
+| Haowen Li | Hardware and software protection | [Email](mailto:z5594850@ad.unsw.edu.au) |
 
-System integration and experimental testing were conducted collaboratively.
+System integration, hardware debugging and experimental 
+validation were conducted collaboratively by all team members.
